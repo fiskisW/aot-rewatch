@@ -1,0 +1,28 @@
+{
+  "id": "io.github.fiskisw.aotrewatch",
+  "version": "1.1.0",
+  "name": "AOT Rewatch Cloud",
+  "description": "Four seasons with all eight OVAs and both Final Chapters. Original episode numbers appear in each title.",
+  "types": [
+    "series"
+  ],
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "idPrefixes": [
+    "aotrewatch"
+  ],
+  "catalogs": [
+    {
+      "type": "series",
+      "id": "rewatch",
+      "name": "AOT Rewatch",
+      "extra": [
+        {
+          "name": "search"
+        }
+      ]
+    }
+  ]
+}
